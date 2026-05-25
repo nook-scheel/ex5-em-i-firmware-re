@@ -1,0 +1,21 @@
+# Obsidian local workspace files
+.obsidian/workspace*
+.obsidian/cache
+.obsidian/graph.json
+
+# OS metadata
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Editor caches
+.vscode/
+.idea/
+
+# Local artifacts which must never be published
+private/
+secrets/
+*.pin
+*.key
+*_private.md
